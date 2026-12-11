@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { colors: { primary:'#142D4E', teal:'#1E7277', ink:'#172B3A', muted:'#526277', line:'#E2E8F0', wash:'#F5F8FB', panel:'#EEF3F8' }, fontFamily: { sans:['Inter','sans-serif'], display:['Plus Jakarta Sans','sans-serif'], mono:['IBM Plex Mono','monospace'] } } }, plugins: [] };

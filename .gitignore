@@ -1,0 +1,23 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.env
+chroma_db/
+storage/
+
+# Chroma database
+storage/chroma/
+# Local generated files
+*.log
+.DS_Store
+
+# Large research datasets
+data/raw/
+# Experimental model artifacts
+experiments/**/reproducibility_run/
+# Archived and unused models
+backend/models/archive/
+backend/models/knee_oa_progression_rf.joblib
+backend/models/working_rf.joblib
